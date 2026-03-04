@@ -1,0 +1,106 @@
+Metadata-Version: 2.4
+Name: docpulse
+Version: 0.1.0
+Summary: Living Documentation Generator
+Author: Shibam
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: click>=8.1.7
+Requires-Dist: watchdog>=3.0.0
+Requires-Dist: pyyaml>=6.0.1
+Requires-Dist: jinja2>=3.1.2
+Requires-Dist: rich>=13.7.0
+Requires-Dist: gitpython>=3.1.41
+Dynamic: license-file
+
+# DocPulse
+
+![DocPulse Hero](docs/images/hero.png)
+
+> **Living Documentation Generator**
+
+[![Living Documentation](https://img.shields.io/badge/docs-living-00f0ff?style=for-the-badge)](https://github.com/shibam/docpulse) 
+[![Author](https://img.shields.io/badge/author-Shibam-blueviolet?style=for-the-badge)](#)
+
+*Note: This README is automatically generated and kept in sync by DocPulse.*
+
+---
+
+## 🌟 Features
+
+![DocPulse Features](docs/images/features.png)
+
+- **Living Documentation**: Connects to your git hooks to ensure docs are always updated.
+- **Smart Analysis**: AST-based parsing for deep code understanding (Python and JS).
+- **Auto-Architecture**: Dynamically creates Mermaid.js architecture diagrams.
+- **API generation**: Keeps your API references accurate without manual effort.
+
+## 🏗️ Architecture Flow
+
+![Architecture Workflow](docs/images/architecture.png)
+
+## 🚀 Getting Started
+
+### Installation
+
+```bash
+pip install -e .
+```
+
+### Initialization
+
+Run the following command in your project root to create a `docpulse.yaml` config file:
+
+```bash
+docpulse init
+```
+
+### Generating Documentation
+
+To manually generate your documentation, run:
+
+```bash
+docpulse generate
+```
+
+### Git Hooks Integration (Magic Mode ✨)
+
+To automatically update documentation on every commit:
+
+```bash
+docpulse install-hooks
+```
+
+### Watching for Changes
+
+To run DocPulse in background and update docs on file save:
+
+```bash
+docpulse watch
+```
+
+## ⚙️ Configuration (`docpulse.yaml`)
+
+```yaml
+project_name: My Project
+description: A project documented by DocPulse.
+source_dirs:
+  - src
+docs_dir: docs
+generators:
+  readme: true
+  api_docs: true
+  architecture: true
+  onboarding: false
+ignore_patterns:
+  - tests
+  - migrations
+  - node_modules
+  - venv
+  - __pycache__
+```
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. Author: **Shibam**.

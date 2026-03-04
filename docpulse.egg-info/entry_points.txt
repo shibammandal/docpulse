@@ -1,0 +1,2 @@
+[console_scripts]
+docpulse = docpulse.cli:cli
