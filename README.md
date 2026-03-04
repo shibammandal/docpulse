@@ -1,11 +1,9 @@
-# Welcome to My Project
 
-![DocPulse Hero](docs/images/hero.png)
+# Docpulse
 
 > **A project documented by DocPulse.**
 
-[![Living Documentation](https://img.shields.io/badge/docs-living-00f0ff?style=for-the-badge)](https://github.com/shibam/docpulse) 
-[![Author](https://img.shields.io/badge/author-Shibam-blueviolet?style=for-the-badge)](#)
+
 
 *Note: This README is automatically generated and kept in sync by DocPulse.*
 
@@ -13,7 +11,7 @@
 
 ## 🌟 Features
 
-![DocPulse Features](docs/images/features.png)
+
 
 - **Living Documentation**: Connects to your git hooks to ensure docs are always updated.
 - **Smart Analysis**: AST-based parsing for deep code understanding.
@@ -22,7 +20,7 @@
 
 ## 🏗️ Architecture Flow
 
-![Architecture Workflow](docs/images/architecture.png)
+
 
 ## 📦 Project Stats
 
