@@ -14,3 +14,15 @@ docpulse.yaml
 docs/api/
 docs/architecture/
 docs/onboarding/
+docpulse.egg-info/
+docpulse.db
+
+# Secrets — NEVER commit these
+api/.env
+web/.env.local
+*.pem
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
